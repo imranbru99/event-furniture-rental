@@ -247,5 +247,7 @@ Staff: staging and strike updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
